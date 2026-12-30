@@ -1,0 +1,11 @@
+{% comment %} Citation and download/code links. Usage: include publication-links.html item=post {% endcomment %}
+{% assign item = include.item %}
+{% if item.citation or item.paperurl or item.slidesurl or item.bibtexurl or item.githuburl %}
+  <p{% if include.style %} style="{{ include.style }}"{% endif %}>
+    {% if item.citation %}Recommended citation: {{ item.citation }}<br />{% endif %}
+    {% if item.paperurl %}<a href="{{ item.paperurl }}"><i class="fa fa-fw fa-file-pdf" aria-hidden="true"></i>Download Paper</a>{% endif %}
+    {% if item.slidesurl %}{% if item.paperurl %} | {% endif %}<a href="{{ item.slidesurl }}"><i class="fa fa-fw fa-file-powerpoint" aria-hidden="true"></i>Download Slides</a>{% endif %}
+    {% if item.bibtexurl %}{% if item.paperurl or item.slidesurl %} | {% endif %}<a href="{{ item.bibtexurl }}"><i class="fa fa-fw fa-vial" aria-hidden="true"></i>Download Bibtex</a>{% endif %}
+    {% if item.githuburl %}{% if item.paperurl or item.slidesurl or item.bibtexurl %} | {% endif %}<a href="{{ item.githuburl }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i>GitHub</a>{% endif %}
+  </p>
+{% endif %}

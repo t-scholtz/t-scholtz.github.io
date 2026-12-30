@@ -56,18 +56,19 @@ redirect_from:
 </div>
 
 ---
-Human history is, at its core, a story of technological progress. Historians may focus on kings, and political scientists may debate policy, but lasting change comes from technological innovation. Shakespeare’s impact on the English language was only possible because of the invention and widespread adoption of the printing press. I’m motivated to help humanity by pushing technological boundaries.
-
-I am a PhD student in Computer Engineering, focusing on computer architecture and embedded systems. My research sits at the intersection of low-level systems and hardware–software co-design, with a particular interest in domain-specific architectures.
+Human history is, at its core, a story of technological progress. Historians may focus on kings, and political scientists may debate policy, but lasting change comes from technological innovation and research. Shakespeare’s impact on the English language was only possible because of the invention and adoption of the printing press. I believe in helping the world through research and the development of technology and ideas.
 
 ## Current Position
 
 **Graduate Research Assistant — [FoRTE Lab](https://forte-research.com/), Virginia Tech**  
-I work on automated bespoke processor generation tools, with a focus on evaluating the effectiveness of bespoke processors.
+
+My master's work uses symbolic execution to determine what software actually needs from a processor, and uses that to generate bespoke hardware. For my PhD, I want to turn that kind of analysis toward AI. As models and agents write more code and take more actions on their own, producing output is getting cheaper than checking it. I want to build tools that check what these systems actually did, rather than relying on what they report.
 
 ## Education
 
-**Ph.D. in Computer Engineering, Virginia Tech** \| *2025 – Present*  
+**Ph.D. in Computer Science, Virginia Tech** \| *2027 – Present*  
 Advisor: Matthew Hicks  
 
+**MS in Computer Engineering, Virginia Tech** \| *2025 – 2026*  
+ 
 **B.S. in Computer Engineering, University at Buffalo** \| *2021 – 2025*
